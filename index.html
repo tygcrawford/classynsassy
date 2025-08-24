@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="./styles/compiled.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=WindSong:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <title>Classy 'n Sassy</title>
+  </head>
+  <body class="bg-black font-sans font-light text-white">
+    <header class="absolute top-0 w-full content-center">
+      <div
+        id="logo"
+        class="pb-4 pt-4 text-center font-logo text-4xl text-white"
+      >
+        Classy 'n Sassy
+      </div>
+    </header>
+    <main class="">
+      <div
+        id="hero"
+        class="flex h-screen items-center justify-center bg-hero bg-cover bg-center"
+      >
+        <div
+          id="hero-content"
+          class="flex w-1/2 flex-col items-center text-white"
+        >
+          <div
+            id="hero-text"
+            class="mb-12 text-center font-serif text-8xl font-semibold"
+          >
+            Serving classics with a twist
+          </div>
+          <a
+            href="#booking"
+            id="hero-button"
+            class="rounded-full bg-white px-6 py-4 text-base text-zinc-900 transition-all hover:scale-105 hover:shadow-md"
+          >
+            Book Now
+          </a>
+        </div>
+      </div>
+      <div id="intro" class="flex justify-center bg-white py-24 text-zinc-900">
+        <div
+          id="intro-wrapper"
+          class="grid w-2/3 grid-cols-2 place-items-center gap-12"
+        >
+          <div id="intro-content">
+            <div
+              id="intro-header"
+              class="mb-8 font-serif text-6xl font-semibold"
+            >
+              A one-of-a-kind cocktail bar
+            </div>
+            <div id="intro-body" class="text-sm">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+              reprehenderit in voluptate velit esse cillum dolore eu fugiat
+              nulla pariatur. Excepteur sint occaecat cupidatat non proident,
+              sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </div>
+          </div>
+          <div
+            id="intro-image-container"
+            class="size-96 rounded-full bg-intro bg-cover bg-center"
+          ></div>
+        </div>
+      </div>
+      <div
+        id="location"
+        class="flex justify-center bg-zinc-900 py-24 text-white"
+      >
+        <div
+          id="location-wrapper"
+          class="grid w-2/3 grid-cols-3 place-items-center gap-12"
+        >
+          <div
+            id="location-image"
+            class="size-64 rounded-lg bg-location bg-cover bg-center"
+          ></div>
+          <div
+            id="location-content"
+            class="col-span-2 font-serif text-6xl text-yellow-400"
+          >
+            Located in the mountains of
+            <span class="font-black">Western North Carolina</span>
+            <span class="mt-4 block font-sans text-lg font-thin italic"
+              >Sylva, NC</span
+            >
+          </div>
+        </div>
+      </div>
+      <div id="booking" class="bg-yellow-400 py-24">
+        <div id="booking-wrapper">
+          <div
+            id="booking-header"
+            class="text-center font-serif text-6xl font-bold text-zinc-900"
+          >
+            Book For Your Event
+          </div>
+          <form action="POST" id="booking-form" class="w-2/3">
+            <div id="name">
+              <input
+                type="text"
+                name="fname"
+                id="fname"
+                placeholder="First Name"
+                class="text-zinc-900"
+              />
+              <input
+                type="text"
+                name="lname"
+                id="lname"
+                placeholder="Last Name"
+                class="text-zinc-900"
+              />
+            </div>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Email"
+              class="text-zinc-900"
+            />
+            <input
+              type="tel"
+              name=""
+              id=""
+              placeholder="Phone Number"
+              class="text-zinc-900"
+            />
+            <input
+              type="date"
+              name="eventdate"
+              id="eventdate"
+              class="text-zinc-900"
+            />
+            <select name="eventtype" id="eventtype">
+              <option value="wedding">Wedding</option>
+              <option value="party">Party</option>
+              <option value="other">Other</option>
+            </select>
+            <input type="text" name="othereventtype" id="othereventtype" />
+            <input type="text" name="eventlocation" id="eventlocation" />
+          </form>
+        </div>
+      </div>
+    </main>
+    <footer
+      class="flex justify-between bg-zinc-900 px-8 py-12 text-sm font-thin text-zinc-300"
+    >
+      <div id="footer-content" class="">
+        <span class="mb-6 block font-logo text-xl">Classy 'n Sassy</span>
+        <span class="mb-4 block">fakeemail@gmail.com</span>
+        <span class="mb-4 block">(987) 654-3210</span>
+        <span class="block text-zinc-500">&#169; 2024 Sassy 'n Classy</span>
+      </div>
+      <div id="footer-socials" class="grid grid-cols-2 gap-4">
+        <i
+          class="fa-brands fa-instagram text-4xl transition-all hover:cursor-pointer hover:text-zinc-400"
+        ></i>
+        <i
+          class="fa-brands fa-facebook text-4xl transition-all hover:cursor-pointer hover:text-zinc-400"
+        ></i>
+      </div>
+    </footer>
+  </body>
+</html>
