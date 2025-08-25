@@ -6,6 +6,8 @@
 
     <link rel="stylesheet" href="./styles/compiled.css" />
 
+    <script src="./scripts/main.js"></script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -43,7 +45,7 @@
         >
           <div
             id="hero-text"
-            class="mb-12 text-center font-serif text-8xl font-semibold"
+            class="mb-12 text-center font-serif text-6xl font-semibold md:text-8xl"
           >
             Serving classics with a twist
           </div>
@@ -59,28 +61,33 @@
       <div id="intro" class="flex justify-center bg-white py-24 text-zinc-900">
         <div
           id="intro-wrapper"
-          class="grid w-2/3 grid-cols-2 place-items-center gap-12"
+          class="grid w-2/3 grid-cols-1 place-items-center gap-12 lg:grid-cols-2"
         >
-          <div id="intro-content">
+          <div id="intro-content" class="order-last lg:order-first">
             <div
               id="intro-header"
-              class="mb-8 font-serif text-6xl font-semibold"
+              class="mb-8 font-serif text-4xl font-semibold md:text-6xl"
             >
-              A one-of-a-kind cocktail bar
+              Sip, Savor, Celebrate
             </div>
             <div id="intro-body" class="text-sm">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-              reprehenderit in voluptate velit esse cillum dolore eu fugiat
-              nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-              sunt in culpa qui officia deserunt mollit anim id est laborum.
+              Classy n’ Sassy is a mobile cocktail bar that brings playful
+              energy and unforgettable flavor to weddings, parties, and social
+              gatherings of every kind. We mix sophistication with personality,
+              offering everything from classic favorites to fully customized
+              cocktail menus designed just for your event. Our professional
+              bartenders don’t just pour drinks, they bring the vibe, keeping
+              the atmosphere lively, welcoming, and full of fun while making
+              sure every guest has something they’ll love in hand. Whether
+              you’re looking for a few signature cocktails to set the tone or a
+              full-service bar experience that keeps the celebration going,
+              Classy n’ Sassy delivers drinks with style, charm, and just the
+              right amount of sass.
             </div>
           </div>
           <div
             id="intro-image-container"
-            class="size-96 rounded-full bg-intro bg-cover bg-center"
+            class="size-72 rounded-full bg-intro bg-cover bg-center lg:size-96"
           ></div>
         </div>
       </div>
@@ -90,7 +97,7 @@
       >
         <div
           id="location-wrapper"
-          class="grid w-2/3 grid-cols-3 place-items-center gap-12"
+          class="grid w-2/3 grid-cols-1 gap-12 lg:grid-cols-3 lg:place-items-center"
         >
           <div
             id="location-image"
@@ -98,7 +105,7 @@
           ></div>
           <div
             id="location-content"
-            class="col-span-2 font-serif text-6xl text-yellow-400"
+            class="col-span-1 font-serif text-4xl text-yellow-400 md:text-6xl lg:col-span-2"
           >
             Located in the mountains of
             <span class="font-black">Western North Carolina</span>
@@ -108,59 +115,24 @@
           </div>
         </div>
       </div>
-      <div id="booking" class="bg-yellow-400 py-24">
-        <div id="booking-wrapper">
+      <div id="booking" class="flex justify-center bg-yellow-400 py-24">
+        <div
+          id="booking-wrapper"
+          class="flex w-2/3 flex-col justify-center gap-12 text-zinc-900"
+        >
           <div
             id="booking-header"
             class="text-center font-serif text-6xl font-bold text-zinc-900"
           >
             Book For Your Event
           </div>
-          <form action="POST" id="booking-form" class="w-2/3">
-            <div id="name">
-              <input
-                type="text"
-                name="fname"
-                id="fname"
-                placeholder="First Name"
-                class="text-zinc-900"
-              />
-              <input
-                type="text"
-                name="lname"
-                id="lname"
-                placeholder="Last Name"
-                class="text-zinc-900"
-              />
-            </div>
-            <input
-              type="email"
-              name="email"
-              id="email"
-              placeholder="Email"
-              class="text-zinc-900"
-            />
-            <input
-              type="tel"
-              name=""
-              id=""
-              placeholder="Phone Number"
-              class="text-zinc-900"
-            />
-            <input
-              type="date"
-              name="eventdate"
-              id="eventdate"
-              class="text-zinc-900"
-            />
-            <select name="eventtype" id="eventtype">
-              <option value="wedding">Wedding</option>
-              <option value="party">Party</option>
-              <option value="other">Other</option>
-            </select>
-            <input type="text" name="othereventtype" id="othereventtype" />
-            <input type="text" name="eventlocation" id="eventlocation" />
-          </form>
+          <div id="booking-content" class="text-center">
+            For now, booking, quotes, and inquiries can be can all be handled by
+            reaching out to us at
+            <span id="booking-email" class="cursor-pointer underline"
+              >classynsassy@gmail.com</span
+            >.
+          </div>
         </div>
       </div>
     </main>
@@ -169,18 +141,30 @@
     >
       <div id="footer-content" class="">
         <span class="mb-6 block font-logo text-xl">Classy 'n Sassy</span>
-        <span class="mb-4 block">fakeemail@gmail.com</span>
-        <span class="mb-4 block">(987) 654-3210</span>
+        <span class="mb-4 block">classynsassywnc@gmail.com</span>
+        <span class="mb-4 block">(828) 506-1651</span>
         <span class="block text-zinc-500">&#169; 2024 Sassy 'n Classy</span>
       </div>
       <div id="footer-socials" class="grid grid-cols-2 gap-4">
-        <i
-          class="fa-brands fa-instagram text-4xl transition-all hover:cursor-pointer hover:text-zinc-400"
-        ></i>
-        <i
-          class="fa-brands fa-facebook text-4xl transition-all hover:cursor-pointer hover:text-zinc-400"
-        ></i>
+        <a
+          href="https://www.instagram.com/classynsassywnc?igsh=MWtsa3N4dnB5cHhzeQ%3D%3D&utm_source=qr"
+        >
+          <i
+            class="fa-brands fa-instagram text-4xl transition-all hover:cursor-pointer hover:text-zinc-400"
+          ></i>
+        </a>
+        <a href="https://www.facebook.com/share/1EebznnP8W/?mibextid=wwXIfr">
+          <i
+            class="fa-brands fa-facebook text-4xl transition-all hover:cursor-pointer hover:text-zinc-400"
+          ></i>
+        </a>
       </div>
     </footer>
+    <div
+      id="copy-popup"
+      class="fixed bottom-0 left-0 right-0 m-3 translate-y-full rounded-md bg-zinc-50 p-3 text-zinc-900 opacity-0 transition-all sm:right-auto"
+    >
+      Copied to your clipboard! 🥂
+    </div>
   </body>
 </html>
