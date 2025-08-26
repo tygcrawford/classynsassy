@@ -25,7 +25,7 @@
 
     <title>Classy 'n Sassy</title>
   </head>
-  <body class="bg-black font-sans font-light text-white">
+  <body class="bg-zinc-900 font-sans font-light text-white">
     <header class="absolute top-0 w-full content-center">
       <div
         id="logo"
@@ -76,10 +76,10 @@
               gatherings of every kind. We mix sophistication with personality,
               offering everything from classic favorites to fully customized
               cocktail menus designed just for your event. Our professional
-              bartenders don’t just pour drinks, they bring the vibe, keeping
+              bartenders don't just pour drinks, they bring the vibe, keeping
               the atmosphere lively, welcoming, and full of fun while making
-              sure every guest has something they’ll love in hand. Whether
-              you’re looking for a few signature cocktails to set the tone or a
+              sure every guest has something they'll love in hand. Whether
+              you're looking for a few signature cocktails to set the tone or a
               full-service bar experience that keeps the celebration going,
               Classy 'n Sassy delivers drinks with style, charm, and just the
               right amount of sass.
@@ -93,7 +93,7 @@
       </div>
       <div
         id="location"
-        class="flex justify-center bg-zinc-900 py-24 text-white"
+        class="flex justify-center bg-zinc-900 py-24 text-yellow-400"
       >
         <div
           id="location-wrapper"
@@ -105,7 +105,7 @@
           ></div>
           <div
             id="location-content"
-            class="col-span-1 font-serif text-4xl text-yellow-400 md:text-6xl lg:col-span-2"
+            class="col-span-1 font-serif text-4xl md:text-6xl lg:col-span-2"
           >
             Located in the mountains of
             <span class="font-black">Western North Carolina</span>
@@ -115,20 +115,139 @@
           </div>
         </div>
       </div>
-      <div id="booking" class="flex justify-center bg-yellow-400 py-24">
+      <div id="faq" class="flex justify-center bg-white py-24 text-zinc-900">
+        <div id="faq-wrapper" class="flex w-2/3 flex-col justify-center gap-12">
+          <div
+            id="faq-header"
+            class="font-serif text-4xl font-semibold md:text-6xl"
+          >
+            FAQ
+          </div>
+          <div id="faq-accordion" class="flex flex-col justify-center gap-6">
+            <div class="accordion-item">
+              <div
+                class="accordion-header flex cursor-pointer items-center justify-between text-xl font-semibold"
+              >
+                <div class="accordion-title">What is Lorem ipsum?</div>
+                <i
+                  class="fa-solid fa-angle-down mx-2 rotate-90 text-xl transition-all"
+                ></i>
+              </div>
+              <div
+                class="accordion-body max-h-0 overflow-hidden py-0 transition-all"
+              >
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam
+                porttitor neque a finibus placerat. Sed nec nisl nibh. Aenean
+                fermentum metus et pharetra finibus. Integer cursus lobortis
+                dui, et blandit.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div
+                class="accordion-header flex cursor-pointer items-center justify-between text-xl font-semibold"
+              >
+                <div class="accordion-title">What is Lorem ipsum?</div>
+                <i
+                  class="fa-solid fa-angle-down mx-2 rotate-90 text-xl transition-all"
+                ></i>
+              </div>
+              <div
+                class="accordion-body max-h-0 overflow-hidden py-0 transition-all"
+              >
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam
+                porttitor neque a finibus placerat. Sed nec nisl nibh. Aenean
+                fermentum metus et pharetra finibus. Integer cursus lobortis
+                dui, et blandit.
+              </div>
+            </div>
+            <div class="accordion-item">
+              <div
+                class="accordion-header flex cursor-pointer items-center justify-between text-xl font-semibold"
+              >
+                <div class="accordion-title">What is Lorem ipsum?</div>
+                <i
+                  class="fa-solid fa-angle-down mx-2 rotate-90 text-xl transition-all"
+                ></i>
+              </div>
+              <div
+                class="accordion-body max-h-0 overflow-hidden py-0 transition-all"
+              >
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam
+                porttitor neque a finibus placerat. Sed nec nisl nibh. Aenean
+                fermentum metus et pharetra finibus. Integer cursus lobortis
+                dui, et blandit.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="photos" class="flex justify-center bg-zinc-900 text-white">
+        <div
+          id="photos-wrapper"
+          class="flex w-2/3 flex-col justify-center gap-12 py-24"
+        >
+          <div
+            id="photos-header"
+            class="text-center font-serif text-4xl font-semibold md:text-6xl"
+          >
+            Photos
+          </div>
+          <div id="carousel-wrapper">
+            <div
+              id="carousel"
+              class="relative m-auto aspect-square max-w-sm overflow-hidden bg-zinc-800"
+            >
+              <div
+                id="carousel-track"
+                class="absolute grid h-full auto-cols-[100%] grid-flow-col overflow-visible transition-all"
+              ></div>
+              <div
+                id="carousel-hud"
+                class="absolute flex h-full w-full items-center"
+              >
+                <div
+                  id="carousel-buttons"
+                  class="flex w-full items-center justify-between text-4xl"
+                >
+                  <div id="carousel-prev-button">
+                    <i
+                      class="fa-solid fa-angle-left shadown-black cursor-pointer p-3 opacity-30 shadow-md transition-all hover:opacity-60"
+                    ></i>
+                  </div>
+                  <div id="carousel-next-button">
+                    <i
+                      class="fa-solid fa-angle-right cursor-pointer p-3 opacity-30 shadow-sm transition-all hover:opacity-60"
+                    ></i>
+                  </div>
+                </div>
+                <div
+                  id="carousel-dots-wrapper"
+                  class="absolute bottom-4 flex w-full justify-center"
+                >
+                  <div id="carousel-dots" class="flex gap-1"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        id="booking"
+        class="flex justify-center bg-yellow-400 py-24 text-zinc-900"
+      >
         <div
           id="booking-wrapper"
-          class="flex w-2/3 flex-col justify-center gap-12 text-zinc-900"
+          class="flex w-2/3 flex-col justify-center gap-12"
         >
           <div
             id="booking-header"
-            class="text-center font-serif text-6xl font-bold text-zinc-900"
+            class="text-center font-serif text-6xl font-bold"
           >
             Book For Your Event
           </div>
           <div id="booking-content" class="text-center">
-            For now, booking, quotes, and inquiries can be handled by
-            reaching out to us at
+            For now, booking, quotes, and inquiries can be handled by reaching
+            out to us at
             <span id="booking-email" class="cursor-pointer underline"
               >classynsassy@gmail.com</span
             >.
