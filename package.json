@@ -1,9 +1,12 @@
 {
-  "name": "sassynclassy",
+  "name": "classynsassy",
   "version": "1.0.0",
   "main": "tailwind.config.js",
   "scripts": {
-    "test": "npx tailwindcss -i ./styles/main.css -o ./styles/compiled.css --watch"
+    "dev": "npm run dev-server & npm run dev-tailwind",
+    "dev-server": "browser-sync start --server ./ --files ./",
+    "dev-tailwind": "npx tailwindcss -i ./styles/main.css -o ./styles/compiled.css --watch",
+    "build": "npx tailwindcss -i ./styles/main.css -o ./styles/compiled.css"
   },
   "keywords": [],
   "author": "",
