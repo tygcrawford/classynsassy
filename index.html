@@ -3,13 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Classy 'n Sassy is a mobile cocktail bar serving weddings, parties and events across Western North Carolina."
+    />
+    <meta name="theme-color" content="#0E0D0C" />
+    <title>Classy 'n Sassy | Mobile Bartending in Western NC</title>
 
+    <link rel="icon" href="./favicon.ico" />
     <link rel="stylesheet" href="./styles/compiled.css" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=WindSong:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..800;1,400..800&family=WindSong:wght@400;500&display=swap"
       rel="stylesheet"
     />
 
@@ -21,166 +28,498 @@
       referrerpolicy="no-referrer"
     />
 
-    <title>Classy 'n Sassy</title>
+    <script src="./scripts/main.js" defer></script>
   </head>
-  <body class="bg-black font-sans font-light text-white">
-    <header class="absolute top-0 w-full content-center">
-      <div
-        id="logo"
-        class="pb-4 pt-4 text-center font-logo text-4xl text-white"
+
+  <body class="bg-ink font-sans font-light text-cream/80 antialiased">
+    <!-- ===== Header / Nav ===== -->
+    <header
+      id="site-header"
+      class="fixed inset-x-0 top-0 z-50 transition-colors duration-300"
+    >
+      <nav
+        class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4"
       >
-        Classy 'n Sassy
-      </div>
+        <a href="#top" class="font-logo text-3xl text-gold md:text-4xl">
+          Classy 'n Sassy
+        </a>
+
+        <ul
+          class="hidden items-center gap-8 text-xs uppercase tracking-widest md:flex"
+        >
+          <li><a href="#about" class="transition hover:text-gold">About</a></li>
+          <li>
+            <a href="#services" class="transition hover:text-gold">Services</a>
+          </li>
+          <li>
+            <a href="#gallery" class="transition hover:text-gold">Gallery</a>
+          </li>
+          <li><a href="#faq" class="transition hover:text-gold">FAQ</a></li>
+          <li>
+            <a
+              href="#booking"
+              class="rounded-full border border-gold px-5 py-2 text-gold transition hover:bg-gold hover:text-ink"
+              >Book Now</a
+            >
+          </li>
+        </ul>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          class="text-2xl text-gold md:hidden"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </nav>
+
+      <ul
+        id="mobile-menu"
+        class="hidden flex-col gap-1 border-t border-ink-600 bg-ink px-6 py-4 text-sm uppercase tracking-widest md:hidden"
+      >
+        <li><a href="#about" class="block py-3">About</a></li>
+        <li><a href="#services" class="block py-3">Services</a></li>
+        <li><a href="#gallery" class="block py-3">Gallery</a></li>
+        <li><a href="#faq" class="block py-3">FAQ</a></li>
+        <li><a href="#booking" class="block py-3 text-gold">Book Now</a></li>
+      </ul>
     </header>
-    <main class="">
-      <div
+
+    <main id="top">
+      <!-- ===== Hero ===== -->
+      <section
         id="hero"
-        class="flex h-screen items-center justify-center bg-hero bg-cover bg-center"
+        class="relative flex min-h-screen items-center justify-center bg-hero bg-cover bg-center"
       >
         <div
-          id="hero-content"
-          class="flex w-1/2 flex-col items-center text-white"
-        >
-          <div
-            id="hero-text"
-            class="mb-12 text-center font-serif text-8xl font-semibold"
+          class="absolute inset-0 bg-gradient-to-b from-ink/80 via-ink/60 to-ink"
+        ></div>
+
+        <div class="relative z-10 mx-auto max-w-4xl px-6 text-center">
+          <p class="section-eyebrow">Mobile Bartending &middot; Western NC</p>
+          <h1
+            class="mb-8 font-serif text-5xl font-semibold leading-tight text-cream md:text-7xl"
           >
-            Serving classics with a twist
+            Serving classics <br class="hidden sm:block" />
+            <span class="italic text-gold">with a twist</span>
+          </h1>
+          <p class="mx-auto mb-10 max-w-xl text-lg text-cream/70">
+            A mobile cocktail bar for weddings, parties and gatherings of every
+            kind. We bring the bar, the drinks and the good time.
+          </p>
+          <div class="flex flex-col justify-center gap-4 sm:flex-row">
+            <a href="#booking" class="btn-gold">Book Your Event</a>
+            <a href="#services" class="btn-outline">What We Offer</a>
           </div>
-          <a
-            href="#booking"
-            id="hero-button"
-            class="rounded-full bg-white px-6 py-4 text-base text-zinc-900 transition-all hover:scale-105 hover:shadow-md"
+        </div>
+
+        <a
+          href="#about"
+          class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce text-gold/70"
+          aria-label="Scroll to about"
+        >
+          <i class="fa-solid fa-chevron-down text-xl"></i>
+        </a>
+      </section>
+
+      <!-- ===== About ===== -->
+      <section id="about" class="py-24 md:py-32">
+        <div
+          class="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-20"
+        >
+          <div class="relative mx-auto w-full max-w-md">
+            <div
+              class="absolute -left-4 -top-4 h-full w-full rounded-lg border border-gold/40"
+            ></div>
+            <img
+              src="./assets/img/about.jpg"
+              alt="The owner of Classy 'n Sassy smiling behind the bar"
+              class="relative aspect-[4/5] w-full rounded-lg object-cover"
+              loading="lazy"
+            />
+          </div>
+
+          <div>
+            <p class="section-eyebrow">Our Story</p>
+            <h2 class="section-title mb-8">Sip, Savor, Celebrate</h2>
+            <div class="space-y-5 leading-relaxed">
+              <p>
+                Classy 'n Sassy is a mobile cocktail bar that brings playful
+                energy and unforgettable flavor to weddings, parties, and social
+                gatherings of every kind. We mix sophistication with
+                personality, offering everything from classic favorites to fully
+                customized cocktail menus designed just for your event.
+              </p>
+              <p>
+                Our bartenders don't just pour drinks, they bring the vibe,
+                keeping the atmosphere lively, welcoming, and full of fun while
+                making sure every guest has something they'll love in hand.
+              </p>
+            </div>
+            <p class="mt-8 font-logo text-4xl text-gold">Cheers!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Services ===== -->
+      <section id="services" class="bg-ink-800 py-24 md:py-32">
+        <div class="mx-auto max-w-6xl px-6">
+          <div class="mx-auto mb-16 max-w-2xl text-center">
+            <p class="section-eyebrow">What We Offer</p>
+            <h2 class="section-title mb-6">A bar built around your event</h2>
+            <p>
+              Whether you want a few signature cocktails to set the tone or a
+              full-service bar that keeps the celebration going.
+            </p>
+          </div>
+
+          <div class="grid gap-8 md:grid-cols-3">
+            <article
+              class="group overflow-hidden rounded-lg border border-ink-600 bg-ink transition hover:border-gold/50"
+            >
+              <img
+                src="./assets/img/pour.jpg"
+                alt="Bartender pouring a margarita into a salt-rimmed cup"
+                class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div class="p-8">
+                <i class="fa-solid fa-martini-glass-citrus mb-4 text-2xl text-gold"></i>
+                <h3 class="mb-3 font-serif text-2xl text-cream">
+                  Full-Service Bar
+                </h3>
+                <p class="text-sm leading-relaxed">
+                  Professional bartenders, bar setup and breakdown, ice, tools
+                  and garnishes. You relax, we handle the rest.
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="group overflow-hidden rounded-lg border border-ink-600 bg-ink transition hover:border-gold/50"
+            >
+              <img
+                src="./assets/img/menu.jpg"
+                alt="Custom cocktail menu in a gold frame next to a Manhattan"
+                class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div class="p-8">
+                <i class="fa-solid fa-scroll mb-4 text-2xl text-gold"></i>
+                <h3 class="mb-3 font-serif text-2xl text-cream">
+                  Custom Cocktail Menus
+                </h3>
+                <p class="text-sm leading-relaxed">
+                  Signature drinks designed around your taste, your theme and
+                  your story, served with a menu to match.
+                </p>
+              </div>
+            </article>
+
+            <article
+              class="group overflow-hidden rounded-lg border border-ink-600 bg-ink transition hover:border-gold/50"
+            >
+              <img
+                src="./assets/img/champagne.jpg"
+                alt="Rows of champagne flutes ready for a toast"
+                class="aspect-[4/3] w-full object-cover object-top transition duration-500 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div class="p-8">
+                <i class="fa-solid fa-champagne-glasses mb-4 text-2xl text-gold"></i>
+                <h3 class="mb-3 font-serif text-2xl text-cream">
+                  Toasts &amp; Celebrations
+                </h3>
+                <p class="text-sm leading-relaxed">
+                  Champagne toasts, beer and wine service, and everything in
+                  between for weddings, birthdays and parties.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Gallery ===== -->
+      <section id="gallery" class="py-24 md:py-32">
+        <div class="mx-auto max-w-6xl px-6">
+          <div class="mb-16 text-center">
+            <p class="section-eyebrow">Gallery</p>
+            <h2 class="section-title">Behind the bar</h2>
+          </div>
+
+          <div class="columns-2 gap-4 md:columns-3 [&>img]:mb-4">
+            <img
+              src="./assets/img/cheers.jpg"
+              alt="Glowing Cheers neon sign over the bar"
+              class="w-full rounded-lg"
+              loading="lazy"
+            />
+            <img
+              src="./assets/img/team.jpg"
+              alt="Two bartenders behind the bar"
+              class="w-full rounded-lg"
+              loading="lazy"
+            />
+            <img
+              src="./assets/img/shaking.jpg"
+              alt="Bartender shaking a cocktail"
+              class="w-full rounded-lg"
+              loading="lazy"
+            />
+            <img
+              src="./assets/img/citrus.jpg"
+              alt="Bartender serving an orange cocktail"
+              class="w-full rounded-lg"
+              loading="lazy"
+            />
+            <img
+              src="./assets/img/menu-sign.jpg"
+              alt="Framed drink menu with cocktails on the bar"
+              class="w-full rounded-lg"
+              loading="lazy"
+            />
+            <img
+              src="./assets/img/mixing.jpg"
+              alt="Bartender mixing a drink"
+              class="w-full rounded-lg"
+              loading="lazy"
+            />
+            <img
+              src="./assets/img/pouring.jpg"
+              alt="Bartender double-pouring a cocktail"
+              class="w-full rounded-lg"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Location banner ===== -->
+      <section class="border-y border-ink-600 bg-ink-800 py-20">
+        <div class="mx-auto max-w-4xl px-6 text-center">
+          <i class="fa-solid fa-mountain-sun mb-6 text-3xl text-gold"></i>
+          <h2 class="font-serif text-3xl leading-snug text-cream md:text-5xl">
+            Proudly serving the mountains of
+            <span class="italic text-gold">Western North Carolina</span>
+          </h2>
+          <p class="mt-4 text-sm uppercase tracking-[0.3em] text-cream/50">
+            Based in Sylva, NC
+          </p>
+        </div>
+      </section>
+
+      <!-- ===== FAQ ===== -->
+      <section id="faq" class="py-24 md:py-32">
+        <div class="mx-auto max-w-3xl px-6">
+          <div class="mb-16 text-center">
+            <p class="section-eyebrow">Questions</p>
+            <h2 class="section-title">Frequently Asked</h2>
+          </div>
+
+          <div class="divide-y divide-ink-600 border-y border-ink-600">
+            <details class="group py-6">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 font-serif text-xl text-cream [&::-webkit-details-marker]:hidden"
+              >
+                How far in advance should I book?
+                <i
+                  class="fa-solid fa-plus text-sm text-gold transition group-open:rotate-45"
+                ></i>
+              </summary>
+              <p class="pt-4 leading-relaxed">
+                Placeholder answer. Popular dates fill up fast, so we recommend
+                reaching out as early as possible.
+              </p>
+            </details>
+
+            <details class="group py-6">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 font-serif text-xl text-cream [&::-webkit-details-marker]:hidden"
+              >
+                Do you provide the alcohol?
+                <i
+                  class="fa-solid fa-plus text-sm text-gold transition group-open:rotate-45"
+                ></i>
+              </summary>
+              <p class="pt-4 leading-relaxed">
+                Placeholder answer. Explain how alcohol purchasing works here.
+              </p>
+            </details>
+
+            <details class="group py-6">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 font-serif text-xl text-cream [&::-webkit-details-marker]:hidden"
+              >
+                How far will you travel?
+                <i
+                  class="fa-solid fa-plus text-sm text-gold transition group-open:rotate-45"
+                ></i>
+              </summary>
+              <p class="pt-4 leading-relaxed">
+                Placeholder answer. Describe your service area and any travel
+                fees.
+              </p>
+            </details>
+
+            <details class="group py-6">
+              <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-4 font-serif text-xl text-cream [&::-webkit-details-marker]:hidden"
+              >
+                Can you create a custom drink for our event?
+                <i
+                  class="fa-solid fa-plus text-sm text-gold transition group-open:rotate-45"
+                ></i>
+              </summary>
+              <p class="pt-4 leading-relaxed">
+                Placeholder answer. Signature cocktails are one of our
+                favorite things to make.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Booking ===== -->
+      <section id="booking" class="bg-ink-800 py-24 md:py-32">
+        <div class="mx-auto max-w-3xl px-6">
+          <div class="mb-12 text-center">
+            <p class="section-eyebrow">Let's Celebrate</p>
+            <h2 class="section-title mb-6">Book for your event</h2>
+            <p>
+              Tell us a little about your event and we'll be in touch with
+              availability and a quote.
+            </p>
+          </div>
+
+          <!-- TODO: point action at a real form handler (Formspree, Netlify Forms, etc.) -->
+          <form
+            id="booking-form"
+            action="#"
+            method="POST"
+            class="grid gap-6 rounded-lg border border-ink-600 bg-ink p-6 sm:grid-cols-2 md:p-10"
           >
-            Book Now
+            <div>
+              <label for="fname" class="form-label">First name</label>
+              <input type="text" id="fname" name="fname" class="form-field" autocomplete="given-name" required />
+            </div>
+            <div>
+              <label for="lname" class="form-label">Last name</label>
+              <input type="text" id="lname" name="lname" class="form-field" autocomplete="family-name" required />
+            </div>
+            <div>
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" name="email" class="form-field" autocomplete="email" required />
+            </div>
+            <div>
+              <label for="phone" class="form-label">Phone</label>
+              <input type="tel" id="phone" name="phone" class="form-field" autocomplete="tel" />
+            </div>
+            <div>
+              <label for="eventdate" class="form-label">Event date</label>
+              <input type="date" id="eventdate" name="eventdate" class="form-field [color-scheme:dark]" required />
+            </div>
+            <div>
+              <label for="guests" class="form-label">Estimated guests</label>
+              <input type="number" id="guests" name="guests" min="1" class="form-field" />
+            </div>
+            <div>
+              <label for="eventtype" class="form-label">Event type</label>
+              <select id="eventtype" name="eventtype" class="form-field">
+                <option value="wedding">Wedding</option>
+                <option value="party">Private Party</option>
+                <option value="corporate">Corporate Event</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="eventlocation" class="form-label">Event location</label>
+              <input type="text" id="eventlocation" name="eventlocation" placeholder="City or venue" class="form-field" />
+            </div>
+            <div class="sm:col-span-2">
+              <label for="message" class="form-label">Tell us more</label>
+              <textarea id="message" name="message" rows="4" class="form-field" placeholder="Drinks you love, theme, questions..."></textarea>
+            </div>
+            <div class="text-center sm:col-span-2">
+              <button type="submit" class="btn-gold">Send Inquiry</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="border-t border-ink-600 py-16 text-sm">
+      <div
+        class="mx-auto flex max-w-6xl flex-col items-center gap-8 px-6 text-center md:flex-row md:justify-between md:text-left"
+      >
+        <div>
+          <a href="#top" class="mb-3 block font-logo text-4xl text-gold"
+            >Classy 'n Sassy</a
+          >
+          <p class="text-cream/50">Mobile bartending &middot; Sylva, NC</p>
+        </div>
+
+        <div class="space-y-2">
+          <a href="mailto:classynsassywnc@gmail.com" class="block transition hover:text-gold">
+            <i class="fa-regular fa-envelope mr-2 text-gold"></i>classynsassywnc@gmail.com
+          </a>
+          <a href="tel:+18285062530" class="block transition hover:text-gold">
+            <i class="fa-solid fa-phone mr-2 text-gold"></i>(828) 506-2530
+          </a>
+        </div>
+
+        <div class="flex items-center gap-5 text-2xl">
+          <a
+            href="https://www.instagram.com/classynsassywnc"
+            target="_blank"
+            rel="noopener"
+            aria-label="Instagram"
+            class="transition hover:text-gold"
+          >
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a
+            href="https://www.facebook.com/share/1EebznnP8W/"
+            target="_blank"
+            rel="noopener"
+            aria-label="Facebook"
+            class="transition hover:text-gold"
+          >
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a
+            href="https://venmo.com/u/classynsassywnc"
+            target="_blank"
+            rel="noopener"
+            aria-label="Venmo"
+            class="transition hover:text-gold"
+          >
+            <svg class="size-6 fill-current" viewBox="0 0 162 162" aria-hidden="true">
+              <path d="M136.8,14.9c4.8,8,7,16.2,7,26.6c0,33.2-28.3,76.2-51.3,106.5H40L19,22.1l46-4.4l11.1,89.6c10.4-16.9,23.2-43.6,23.2-61.7c0-9.9-1.7-16.7-4.4-22.3L136.8,14.9z" />
+            </svg>
+          </a>
+          <a
+            href="https://cash.app/$classynsassywnc"
+            target="_blank"
+            rel="noopener"
+            aria-label="Cash App"
+            class="transition hover:text-gold"
+          >
+            <svg class="size-6 fill-current" viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M41.7 0c6.4 0 9.6 0 13.1 1.1a13.6 13.6 0 0 1 8.1 8.1C64 12.7 64 15.9 64 22.31v19.37c0 6.42 0 9.64-1.1 13.1a13.6 13.6 0 0 1-8.1 8.1C51.3 64 48.1 64 41.7 64H22.3c-6.42 0-9.64 0-13.1-1.1a13.6 13.6 0 0 1-8.1-8.1C0 51.3 0 48.1 0 41.69V22.3c0-6.42 0-9.64 1.1-13.1a13.6 13.6 0 0 1 8.1-8.1C12.7 0 15.9 0 22.3 0h19.4z M42.47 23.8c.5.5 1.33.5 1.8-.0l2.5-2.6c.53-.5.5-1.4-.06-1.94a19.73 19.73 0 0 0-6.72-3.84l.79-3.8c.17-.83-.45-1.61-1.28-1.61h-4.84a1.32 1.32 0 0 0-1.28 1.06l-.7 3.38c-6.44.33-11.9 3.6-11.9 10.3 0 5.8 4.51 8.29 9.28 10 4.51 1.72 6.9 2.36 6.9 4.78 0 2.49-2.38 3.95-5.9 3.95-3.2 0-6.56-1.07-9.16-3.68a1.3 1.3 0 0 0-1.84-.0l-2.7 2.7a1.36 1.36 0 0 0 .0 1.92c2.1 2.07 4.76 3.57 7.792 4.4l-.74 3.57c-.17.83.44 1.6 1.27 1.61l4.85.04a1.32 1.32 0 0 0 1.3-1.06l.7-3.39C40.28 49.07 45 44.8 45 38.57c0-5.74-4.7-8.16-10.4-10.13-3.26-1.21-6.08-2.04-6.08-4.53 0-2.42 2.63-3.38 5.27-3.38 3.36 0 6.59 1.39 8.7 3.29z" />
+            </svg>
           </a>
         </div>
       </div>
-      <div id="intro" class="flex justify-center bg-white py-24 text-zinc-900">
-        <div
-          id="intro-wrapper"
-          class="grid w-2/3 grid-cols-2 place-items-center gap-12"
-        >
-          <div id="intro-content">
-            <div
-              id="intro-header"
-              class="mb-8 font-serif text-6xl font-semibold"
-            >
-              A one-of-a-kind cocktail bar
-            </div>
-            <div id="intro-body" class="text-sm">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-              reprehenderit in voluptate velit esse cillum dolore eu fugiat
-              nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-              sunt in culpa qui officia deserunt mollit anim id est laborum.
-            </div>
-          </div>
-          <div
-            id="intro-image-container"
-            class="size-96 rounded-full bg-intro bg-cover bg-center"
-          ></div>
-        </div>
-      </div>
-      <div
-        id="location"
-        class="flex justify-center bg-zinc-900 py-24 text-white"
-      >
-        <div
-          id="location-wrapper"
-          class="grid w-2/3 grid-cols-3 place-items-center gap-12"
-        >
-          <div
-            id="location-image"
-            class="size-64 rounded-lg bg-location bg-cover bg-center"
-          ></div>
-          <div
-            id="location-content"
-            class="col-span-2 font-serif text-6xl text-yellow-400"
-          >
-            Located in the mountains of
-            <span class="font-black">Western North Carolina</span>
-            <span class="mt-4 block font-sans text-lg font-thin italic"
-              >Sylva, NC</span
-            >
-          </div>
-        </div>
-      </div>
-      <div id="booking" class="bg-yellow-400 py-24">
-        <div id="booking-wrapper">
-          <div
-            id="booking-header"
-            class="text-center font-serif text-6xl font-bold text-zinc-900"
-          >
-            Book For Your Event
-          </div>
-          <form action="POST" id="booking-form" class="w-2/3">
-            <div id="name">
-              <input
-                type="text"
-                name="fname"
-                id="fname"
-                placeholder="First Name"
-                class="text-zinc-900"
-              />
-              <input
-                type="text"
-                name="lname"
-                id="lname"
-                placeholder="Last Name"
-                class="text-zinc-900"
-              />
-            </div>
-            <input
-              type="email"
-              name="email"
-              id="email"
-              placeholder="Email"
-              class="text-zinc-900"
-            />
-            <input
-              type="tel"
-              name=""
-              id=""
-              placeholder="Phone Number"
-              class="text-zinc-900"
-            />
-            <input
-              type="date"
-              name="eventdate"
-              id="eventdate"
-              class="text-zinc-900"
-            />
-            <select name="eventtype" id="eventtype">
-              <option value="wedding">Wedding</option>
-              <option value="party">Party</option>
-              <option value="other">Other</option>
-            </select>
-            <input type="text" name="othereventtype" id="othereventtype" />
-            <input type="text" name="eventlocation" id="eventlocation" />
-          </form>
-        </div>
-      </div>
-    </main>
-    <footer
-      class="flex justify-between bg-zinc-900 px-8 py-12 text-sm font-thin text-zinc-300"
-    >
-      <div id="footer-content" class="">
-        <span class="mb-6 block font-logo text-xl">Classy 'n Sassy</span>
-        <span class="mb-4 block">fakeemail@gmail.com</span>
-        <span class="mb-4 block">(987) 654-3210</span>
-        <span class="block text-zinc-500">&#169; 2024 Sassy 'n Classy</span>
-      </div>
-      <div id="footer-socials" class="grid grid-cols-2 gap-4">
-        <i
-          class="fa-brands fa-instagram text-4xl transition-all hover:cursor-pointer hover:text-zinc-400"
-        ></i>
-        <i
-          class="fa-brands fa-facebook text-4xl transition-all hover:cursor-pointer hover:text-zinc-400"
-        ></i>
-      </div>
+
+      <p class="mt-12 text-center text-xs text-cream/30">
+        &copy; <span id="year">2026</span> Classy 'n Sassy. All rights
+        reserved.
+      </p>
     </footer>
   </body>
 </html>

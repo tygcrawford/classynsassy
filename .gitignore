@@ -32,3 +32,10 @@ yarn-error.log*
 !.vscode/extensions.json
 !.vscode/*.code-snippets
 
+
+### Project ###
+# Original full-size photos (web copies live in assets/img/)
+/assets/IMG_*
+
+### macOS ###
+.DS_Store
