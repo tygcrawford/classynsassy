@@ -74,3 +74,36 @@ document.querySelectorAll("[data-copy]").forEach((el) =>
 // Event date can't be in the past
 const eventDate = document.getElementById("eventdate");
 eventDate.min = new Date().toLocaleDateString("en-CA");
+
+// Booking form: submit to Formspree in the background and show the result inline
+const bookingForm = document.getElementById("booking-form");
+const formStatus = document.getElementById("form-status");
+const submitButton = bookingForm.querySelector('button[type="submit"]');
+const setStatus = (message, isError) => {
+  formStatus.textContent = message;
+  formStatus.classList.remove("hidden", "text-gold", "text-red-400");
+  formStatus.classList.add(isError ? "text-red-400" : "text-gold");
+};
+bookingForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  submitButton.disabled = true;
+  submitButton.textContent = "Sending...";
+  try {
+    const response = await fetch(bookingForm.action, {
+      method: "POST",
+      body: new FormData(bookingForm),
+      headers: { Accept: "application/json" },
+    });
+    if (!response.ok) throw new Error(`Formspree responded ${response.status}`);
+    bookingForm.reset();
+    setStatus("Thanks! We got your inquiry and will be in touch soon. 🥂");
+  } catch {
+    setStatus(
+      "Sorry, something went wrong. Please email us at classynsassywnc@gmail.com.",
+      true,
+    );
+  } finally {
+    submitButton.disabled = false;
+    submitButton.textContent = "Send Inquiry";
+  }
+});

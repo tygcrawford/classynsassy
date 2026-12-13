@@ -10,23 +10,41 @@
     <meta name="theme-color" content="#0E0D0C" />
     <title>Classy 'n Sassy | Mobile Bartending in Western NC</title>
 
-    <link rel="icon" href="./favicon.ico" />
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      imagesrcset="./assets/img/hero-768.webp 768w, ./assets/img/hero-1280.webp 1280w, ./assets/img/hero-1920.webp 1920w, ./assets/img/hero-2400.webp 2400w"
+      imagesizes="100vw"
+      fetchpriority="high"
+    />
     <link rel="stylesheet" href="./styles/compiled.css" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Fonts and icons load without blocking the first paint -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..800;1,400..800&family=WindSong:wght@400;500&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..800;1,400..800&family=WindSong:wght@400;500&display=swap"
+      media="print"
+      onload="this.media='all'"
     />
-
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
       integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..800;1,400..800&family=WindSong:wght@400;500&display=swap" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    </noscript>
 
     <script src="./scripts/main.js" defer></script>
   </head>
@@ -92,8 +110,18 @@
       <!-- ===== Hero ===== -->
       <section
         id="hero"
-        class="relative flex min-h-screen items-center justify-center bg-hero bg-cover bg-center"
+        class="relative flex min-h-screen items-center justify-center overflow-hidden"
       >
+        <img
+          src="./assets/img/hero-1280.webp"
+          srcset="./assets/img/hero-768.webp 768w, ./assets/img/hero-1280.webp 1280w, ./assets/img/hero-1920.webp 1920w, ./assets/img/hero-2400.webp 2400w"
+          sizes="100vw"
+          width="2400"
+          height="1598"
+          alt=""
+          fetchpriority="high"
+          class="absolute inset-0 h-full w-full object-cover"
+        />
         <div
           class="absolute inset-0 bg-gradient-to-b from-ink/80 via-ink/60 to-ink"
         ></div>
@@ -135,10 +163,15 @@
               class="absolute -left-4 -top-4 h-full w-full rounded-lg border border-gold/40"
             ></div>
             <img
-              src="./assets/img/about.jpg"
+              src="./assets/img/about-800.webp"
+              srcset="./assets/img/about-480.webp 480w, ./assets/img/about-800.webp 800w, ./assets/img/about-1200.webp 1200w"
+              sizes="(min-width: 1024px) 448px, calc(100vw - 3rem)"
+              width="1200"
+              height="1801"
               alt="The owner of Classy 'n Sassy smiling behind the bar"
               class="relative aspect-[4/5] w-full rounded-lg object-cover"
               loading="lazy"
+            decoding="async"
             />
           </div>
 
@@ -181,10 +214,15 @@
               class="group overflow-hidden rounded-lg border border-ink-600 bg-ink transition hover:border-gold/50"
             >
               <img
-                src="./assets/img/pour.jpg"
+                src="./assets/img/pour-800.webp"
+              srcset="./assets/img/pour-480.webp 480w, ./assets/img/pour-800.webp 800w, ./assets/img/pour-1200.webp 1200w"
+              sizes="(min-width: 1152px) 352px, (min-width: 768px) 30vw, calc(100vw - 3rem)"
+              width="1200"
+              height="799"
                 alt="Bartender pouring a margarita into a salt-rimmed cup"
                 class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105"
                 loading="lazy"
+              decoding="async"
               />
               <div class="p-8">
                 <i class="fa-solid fa-martini-glass-citrus mb-4 text-2xl text-gold"></i>
@@ -202,10 +240,15 @@
               class="group overflow-hidden rounded-lg border border-ink-600 bg-ink transition hover:border-gold/50"
             >
               <img
-                src="./assets/img/menu.jpg"
+                src="./assets/img/menu-800.webp"
+              srcset="./assets/img/menu-480.webp 480w, ./assets/img/menu-800.webp 800w, ./assets/img/menu-1200.webp 1200w"
+              sizes="(min-width: 1152px) 352px, (min-width: 768px) 30vw, calc(100vw - 3rem)"
+              width="1200"
+              height="900"
                 alt="Custom cocktail menu in a gold frame next to a Manhattan"
                 class="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105"
                 loading="lazy"
+              decoding="async"
               />
               <div class="p-8">
                 <i class="fa-solid fa-scroll mb-4 text-2xl text-gold"></i>
@@ -223,10 +266,15 @@
               class="group overflow-hidden rounded-lg border border-ink-600 bg-ink transition hover:border-gold/50"
             >
               <img
-                src="./assets/img/champagne.jpg"
+                src="./assets/img/champagne-800.webp"
+              srcset="./assets/img/champagne-480.webp 480w, ./assets/img/champagne-800.webp 800w, ./assets/img/champagne-1200.webp 1200w"
+              sizes="(min-width: 1152px) 352px, (min-width: 768px) 30vw, calc(100vw - 3rem)"
+              width="1200"
+              height="1600"
                 alt="Rows of champagne flutes ready for a toast"
-                class="aspect-[4/3] w-full object-cover object-top transition duration-500 group-hover:scale-105"
+                class="aspect-[4/3] w-full object-cover object-[50%_40%] transition duration-500 group-hover:scale-105"
                 loading="lazy"
+              decoding="async"
               />
               <div class="p-8">
                 <i class="fa-solid fa-champagne-glasses mb-4 text-2xl text-gold"></i>
@@ -251,48 +299,72 @@
             <h2 class="section-title">Behind the bar</h2>
           </div>
 
-          <div class="columns-2 gap-4 md:columns-3 [&>img]:mb-4">
+          <div class="grid grid-cols-2 gap-4 md:grid-cols-3">
             <img
-              src="./assets/img/cheers.jpg"
+              src="./assets/img/cheers-800.webp"
+              srcset="./assets/img/cheers-480.webp 480w, ./assets/img/cheers-800.webp 800w, ./assets/img/cheers-1200.webp 1200w"
+              sizes="(min-width: 1152px) 368px, (min-width: 768px) 31vw, 48vw"
+              width="1200"
+              height="1803"
               alt="Glowing Cheers neon sign over the bar"
-              class="w-full rounded-lg"
+              class="aspect-square w-full rounded-lg object-cover"
               loading="lazy"
+              decoding="async"
             />
             <img
-              src="./assets/img/team.jpg"
+              src="./assets/img/team-800.webp"
+              srcset="./assets/img/team-480.webp 480w, ./assets/img/team-800.webp 800w, ./assets/img/team-1200.webp 1200w"
+              sizes="(min-width: 1152px) 368px, (min-width: 768px) 31vw, 48vw"
+              width="1200"
+              height="799"
               alt="Two bartenders behind the bar"
-              class="w-full rounded-lg"
+              class="aspect-square w-full rounded-lg object-cover"
               loading="lazy"
+              decoding="async"
             />
             <img
-              src="./assets/img/shaking.jpg"
+              src="./assets/img/shaking-800.webp"
+              srcset="./assets/img/shaking-480.webp 480w, ./assets/img/shaking-800.webp 800w, ./assets/img/shaking-1200.webp 1200w"
+              sizes="(min-width: 1152px) 368px, (min-width: 768px) 31vw, 48vw"
+              width="1200"
+              height="1803"
               alt="Bartender shaking a cocktail"
-              class="w-full rounded-lg"
+              class="aspect-square w-full rounded-lg object-cover"
               loading="lazy"
+              decoding="async"
             />
             <img
-              src="./assets/img/citrus.jpg"
+              src="./assets/img/citrus-800.webp"
+              srcset="./assets/img/citrus-480.webp 480w, ./assets/img/citrus-800.webp 800w, ./assets/img/citrus-1200.webp 1200w"
+              sizes="(min-width: 1152px) 368px, (min-width: 768px) 31vw, 48vw"
+              width="1200"
+              height="1423"
               alt="Bartender serving an orange cocktail"
-              class="w-full rounded-lg"
+              class="aspect-square w-full rounded-lg object-cover"
               loading="lazy"
+              decoding="async"
             />
             <img
-              src="./assets/img/menu-sign.jpg"
-              alt="Framed drink menu with cocktails on the bar"
-              class="w-full rounded-lg"
-              loading="lazy"
-            />
-            <img
-              src="./assets/img/mixing.jpg"
+              src="./assets/img/mixing-800.webp"
+              srcset="./assets/img/mixing-480.webp 480w, ./assets/img/mixing-800.webp 800w, ./assets/img/mixing-1200.webp 1200w"
+              sizes="(min-width: 1152px) 368px, (min-width: 768px) 31vw, 48vw"
+              width="1200"
+              height="1803"
               alt="Bartender mixing a drink"
-              class="w-full rounded-lg"
+              class="aspect-square w-full rounded-lg object-cover"
               loading="lazy"
+              decoding="async"
             />
             <img
-              src="./assets/img/pouring.jpg"
+              src="./assets/img/pouring-800.webp"
+              srcset="./assets/img/pouring-480.webp 480w, ./assets/img/pouring-800.webp 800w, ./assets/img/pouring-1200.webp 1200w"
+              sizes="(min-width: 1152px) 368px, (min-width: 768px) 31vw, 48vw"
+              width="1200"
+              height="1328"
               alt="Bartender double-pouring a cocktail"
-              class="w-full rounded-lg"
+              class="aspect-square w-full rounded-lg object-cover"
               loading="lazy"
+              decoding="async"
             />
           </div>
         </div>
@@ -395,13 +467,16 @@
             </p>
           </div>
 
-          <!-- TODO: point action at a real form handler (Formspree, Netlify Forms, etc.) -->
+          <!-- Form is defined in formspree.json and deployed with `npm run deploy-forms` -->
           <form
             id="booking-form"
-            action="#"
+            action="https://formspree.io/p/3155983085477035929/f/booking"
             method="POST"
             class="grid gap-6 rounded-lg border border-ink-600 bg-ink p-6 sm:grid-cols-2 md:p-10"
           >
+            <input type="hidden" name="_subject" value="New booking inquiry - Classy 'n Sassy" />
+            <!-- Honeypot: hidden from people, bots fill it in and get discarded -->
+            <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
             <div>
               <label for="fname" class="form-label">First name</label>
               <input type="text" id="fname" name="fname" class="form-field" autocomplete="given-name" required />
@@ -441,11 +516,12 @@
               <input type="text" id="eventlocation" name="eventlocation" placeholder="City or venue" class="form-field" required />
             </div>
             <div class="sm:col-span-2">
-              <label for="message" class="form-label">Tell us more <span class="normal-case tracking-normal text-cream/40">(optional)</span></label>
+              <label for="message" class="form-label">Tell us more <span class="normal-case tracking-normal text-cream/60">(optional)</span></label>
               <textarea id="message" name="message" rows="4" class="form-field" placeholder="Drinks you love, theme, questions..."></textarea>
             </div>
             <div class="text-center sm:col-span-2">
-              <button type="submit" class="btn-gold">Send Inquiry</button>
+              <button type="submit" class="btn-gold disabled:cursor-wait disabled:opacity-60">Send Inquiry</button>
+              <p id="form-status" role="status" aria-live="polite" class="mt-4 hidden text-sm"></p>
             </div>
           </form>
         </div>
@@ -522,7 +598,7 @@
         </div>
       </div>
 
-      <p class="mt-12 text-center text-xs text-cream/30">
+      <p class="mt-12 text-center text-xs text-cream/60">
         &copy; <span id="year">2026</span> Classy 'n Sassy. All rights
         reserved.
       </p>

@@ -3,13 +3,16 @@
   "version": "1.0.0",
   "main": "tailwind.config.js",
   "scripts": {
-    "test": "npx tailwindcss -i ./styles/main.css -o ./styles/compiled.css --watch"
+    "deploy-forms": "formspree deploy",
+    "dev": "tailwindcss -i ./styles/main.css -o ./styles/compiled.css --watch",
+    "build": "tailwindcss -i ./styles/main.css -o ./styles/compiled.css --minify"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "description": "",
   "devDependencies": {
+    "@formspree/cli": "^0.9.6",
     "prettier": "^3.4.2",
     "prettier-plugin-tailwindcss": "^0.6.9",
     "tailwindcss": "^3.4.17"

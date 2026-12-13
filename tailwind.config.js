@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["./index.html", "./scripts/**/*.js"],
+  content: ["./*.html", "./scripts/**/*.js"],
   theme: {
     extend: {
       colors: {
@@ -21,9 +21,6 @@ module.exports = {
         logo: ["WindSong", "cursive"],
         sans: ["Inter", "sans-serif"],
         serif: ["Playfair Display", "serif"],
-      },
-      backgroundImage: {
-        hero: "url('../assets/img/hero.jpg')",
       },
     },
   },
