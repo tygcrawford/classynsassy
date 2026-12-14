@@ -1,0 +1,17 @@
+# Files in the project folder that shouldn't be served on the website
+.git
+.env
+.DS_Store
+.gitignore
+.prettierrc
+.assetsignore
+node_modules
+assets/IMG_*
+styles/main.css
+package.json
+package-lock.json
+tailwind.config.js
+formspree.json
+wrangler.jsonc
+TODO.md
+.wrangler

@@ -7,8 +7,7 @@
 - [ ] Pricing or packages, even just "starting at $X"
 - [ ] Owner's name and story in the About section
 - [ ] 3–5 real testimonials with first name and event type
-- [ ] Host at classynsassywnc.com with HTTPS
-  - nginx: `error_page 404 /404.html;` with an `internal` location, gzip, and cache headers for images/CSS/JS
+- [ ] Host at classynsassywnc.com on Cloudflare (`wrangler.jsonc`), with the custom domain attached
 
 ## Polish and performance
 
