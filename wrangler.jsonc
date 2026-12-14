@@ -1,8 +1,12 @@
 {
   "name": "classynsassy",
   "compatibility_date": "2026-11-01",
+  // Rebuild Tailwind from the current HTML on every deploy (and `wrangler dev`)
+  "build": {
+    "command": "npm run build"
+  },
   "assets": {
-    "directory": ".",
+    "directory": "./public",
     "not_found_handling": "404-page"
   }
 }

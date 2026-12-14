@@ -4,8 +4,8 @@
   "main": "tailwind.config.js",
   "scripts": {
     "deploy-forms": "formspree deploy",
-    "dev": "tailwindcss -i ./styles/main.css -o ./styles/compiled.css --watch",
-    "build": "tailwindcss -i ./styles/main.css -o ./styles/compiled.css --minify"
+    "dev": "tailwindcss -i ./src/styles/main.css -o ./public/styles/site.css --watch",
+    "build": "tailwindcss -i ./src/styles/main.css -o ./public/styles/site.css --minify"
   },
   "keywords": [],
   "author": "",
@@ -15,6 +15,7 @@
     "@formspree/cli": "^0.9.6",
     "prettier": "^3.4.2",
     "prettier-plugin-tailwindcss": "^0.6.9",
-    "tailwindcss": "^3.4.17"
+    "tailwindcss": "^3.4.17",
+    "wrangler": "4.158.0"
   }
 }

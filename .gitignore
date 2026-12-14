@@ -34,11 +34,14 @@ yarn-error.log*
 
 
 ### Project ###
-# Original full-size photos (web copies live in assets/img/)
-/assets/IMG_*
+# Original full-size photos (web copies live in public/assets/img/)
+/photos/
 
 ### macOS ###
 .DS_Store
 
 ### Cloudflare ###
 .wrangler
+
+# Built by `npm run build` (runs automatically on deploy)
+/public/styles/site.css

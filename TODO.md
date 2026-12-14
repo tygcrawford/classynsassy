@@ -7,7 +7,23 @@
 - [ ] Pricing or packages, even just "starting at $X"
 - [ ] Owner's name and story in the About section
 - [ ] 3–5 real testimonials with first name and event type
-- [ ] Host at classynsassywnc.com on Cloudflare (`wrangler.jsonc`), with the custom domain attached
+
+## Launch (deploying fresh-start to master)
+
+Cloudflare Workers dashboard → the `classynsassy` Worker → Settings → Build:
+
+- [ ] Worker name matches `"name"` in `wrangler.jsonc` (`classynsassy`)
+- [ ] Production branch: `master`
+- [ ] Root directory: `/` (the repo root, not `public`)
+- [ ] Build command: empty (`wrangler.jsonc` already runs `npm run build`)
+- [ ] Deploy command: `npx wrangler deploy`
+- [ ] No environment variables needed (the Formspree deploy key stays local in `.env`)
+- [ ] Custom domain classynsassywnc.com attached under Settings → Domains & Routes
+
+Git:
+
+- [ ] On fresh-start: `git merge -s ours master`, then `git checkout master && git merge --ff-only fresh-start` and push
+- [ ] After the deploy: `/package.json` and `/TODO.md` on the live site show the 404 page; images, styles and the form all work
 
 ## Polish and performance
 
