@@ -5,6 +5,8 @@
   "build": {
     "command": "npm run build"
   },
+  // Needed for preview builds of non-production branches (`wrangler preview`)
+  "previews": {},
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"
