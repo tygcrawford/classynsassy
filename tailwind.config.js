@@ -1,12 +1,10 @@
+const plugin = require("tailwindcss/plugin");
+
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: ["./public/**/*.html", "./public/scripts/**/*.js"],
   theme: {
     extend: {
-      screens: {
-        // Phones with little visible height, e.g. browsers with top and bottom toolbars
-        short: { raw: "(max-width: 767px) and (max-height: 700px)" },
-      },
       colors: {
         gold: {
           DEFAULT: "#D6B370",
@@ -28,4 +26,8 @@ module.exports = {
       },
     },
   },
+  plugins: [
+    // `short:` styles apply when the page script flags a short phone screen
+    plugin(({ addVariant }) => addVariant("short", ".short-screen &")),
+  ],
 };

@@ -3,6 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Flag phones with little visible height (e.g. browsers with top and
+      // bottom toolbars). Measured on load and on rotation only, so the layout
+      // doesn't jump when toolbars hide and reappear while scrolling.
+      (function () {
+        var root = document.documentElement;
+        var measure = function () {
+          root.classList.toggle(
+            "short-screen",
+            window.innerWidth < 768 && window.innerHeight <= 700,
+          );
+        };
+        measure();
+        window.addEventListener("orientationchange", function () {
+          setTimeout(measure, 300);
+        });
+      })();
+    </script>
     <meta
       name="description"
       content="Classy 'n Sassy is a mobile cocktail bar serving weddings, parties and events across Western North Carolina."
