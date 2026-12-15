@@ -25,7 +25,6 @@ public/               The website: the only folder that gets published
   scripts/main.js
   styles/site.css     Built by Tailwind (not in git)
 src/styles/main.css   Tailwind source: edit this, not site.css
-photos/               Full-size original photos (not in git)
 formspree.json        Booking form fields and email notifications
 wrangler.jsonc        Cloudflare config
 TODO.md               Launch checklist
@@ -80,11 +79,11 @@ Photos are WebP files with location data and other metadata removed. Each has se
 - Content photos: 480, 800 and 1200 px wide
 - Hero: 768, 1280, 1920 and 2400 px wide
 
-To add a photo, put the original in `photos/` and make the sizes with [cwebp](https://developers.google.com/speed/webp/docs/cwebp):
+To add a photo, make the sizes from the original with [cwebp](https://developers.google.com/speed/webp/docs/cwebp):
 
 ```sh
 for w in 480 800 1200; do
-  cwebp -q 72 -metadata none -resize $w 0 photos/IMG_1234.JPG -o public/assets/img/name-$w.webp
+  cwebp -q 72 -metadata none -resize $w 0 path/to/original.jpg -o public/assets/img/name-$w.webp
 done
 ```
 

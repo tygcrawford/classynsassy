@@ -3,6 +3,10 @@ module.exports = {
   content: ["./public/**/*.html", "./public/scripts/**/*.js"],
   theme: {
     extend: {
+      screens: {
+        // Phones with little visible height, e.g. browsers with top and bottom toolbars
+        short: { raw: "(max-width: 767px) and (max-height: 700px)" },
+      },
       colors: {
         gold: {
           DEFAULT: "#D6B370",
