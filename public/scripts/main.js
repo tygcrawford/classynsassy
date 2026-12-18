@@ -30,7 +30,11 @@ mobileMenu
   .querySelectorAll("a")
   .forEach((link) => link.addEventListener("click", () => setMenuOpen(false)));
 
-document.getElementById("year").textContent = new Date().getFullYear();
+// Copyright years: "2026" this year, then "2026–2027" and so on
+const firstYear = 2026;
+const thisYear = new Date().getFullYear();
+document.getElementById("year").textContent =
+  thisYear > firstYear ? `${firstYear}–${thisYear}` : `${firstYear}`;
 
 // Copy email to clipboard with a little popup
 const popup = document.getElementById("copy-popup");
