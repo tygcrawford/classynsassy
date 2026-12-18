@@ -22,6 +22,9 @@ public/               The website: the only folder that gets published
   assets/img/         Responsive WebP photos
   assets/icons/       App and home screen icons
   assets/og-image.jpg Link preview image
+  robots.txt          Lets search engines and AI crawlers in
+  sitemap.xml         Page list for search engines
+  llms.txt            Plain-text summary for AI assistants
   scripts/main.js
   styles/site.css     Built by Tailwind (not in git)
 src/styles/main.css   Tailwind source: edit this, not site.css

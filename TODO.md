@@ -3,8 +3,8 @@
 ## Before launch
 
 - [ ] Optional: "Email us instead" button with the visitor's details pre-filled, shown if the booking form fails
-- [ ] Real FAQ answers: who supplies the alcohol, travel area and fees, how far ahead to book, deposit and cancellation terms, minimum hours, licensing and insurance, under-21 guests
-- [ ] Pricing or packages, even just "starting at $X"
+- [x] Real FAQ answers: who supplies the alcohol, travel area and fees, how far ahead to book, deposit and cancellation terms, minimum hours, licensing and insurance, under-21 guests
+- [x] Pricing or packages, even just "starting at $X" (in the FAQ: from $700)
 - [ ] Owner's name and story in the About section
 - [x] Real testimonials with first name and event type
 
@@ -40,21 +40,23 @@ Git:
 - [ ] Google Business Profile, filled out completely; ask happy clients for Google reviews
 - [ ] Sharpen the page title and description around real searches
 - [ ] Name the towns served in the page text
-- [ ] Structured data (JSON-LD): `LocalBusiness` and `FAQPage`
-- [ ] `sitemap.xml` and `robots.txt`
+- [x] Structured data (JSON-LD): `LocalBusiness`
+- [x] `sitemap.xml` and `robots.txt` (update `lastmod` in the sitemap after big content changes)
 - [ ] Register in Google Search Console and Bing Webmaster Tools; submit the sitemap
 - [ ] Consistent listings (same name, phone, area): Facebook, Instagram, The Knot, WeddingWire, Yelp, Bing Places, Apple Business Connect
 - [ ] Links back from venues' and vendors' "preferred vendors" pages
 
 ## AI search (ChatGPT, Claude, Perplexity, Gemini)
 
-- [ ] Allow AI crawlers in `robots.txt`: `GPTBot`, `OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended`
+- [x] Allow AI crawlers in `robots.txt`: `GPTBot`, `OAI-SearchBot`, `ClaudeBot`, `PerplexityBot`, `Google-Extended` and others
+- [ ] Cloudflare dashboard: make sure AI bot blocking is off (Security → Bots, and AI Crawl Control) so it doesn't override `robots.txt`
 - [ ] Plain, quotable facts on the page: who, what, where, starting price
 - [ ] FAQ written as real questions with direct answers
 - [ ] Menus and packages as text, not images
 - [ ] Third-party mentions: reviews, wedding directories, local blogs, venue vendor lists
 - [ ] Bing Places and Apple Business Connect
-- [ ] Optional: `llms.txt`
+- [x] `llms.txt`
+- [x] Add FAQ answers and starting price to `llms.txt` and the `LocalBusiness` data
 
 ## After launch
 
