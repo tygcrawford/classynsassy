@@ -21,8 +21,8 @@ Cloudflare Workers dashboard → the `classynsassy` Worker → Settings → Buil
 
 Git:
 
-- [ ] On fresh-start: `git merge -s ours master`, then `git checkout master && git merge --ff-only fresh-start` and push
-- [ ] After the deploy: `/package.json` and `/TODO.md` on the live site show the 404 page; images, styles and the form all work
+- [x] On fresh-start: `git merge -s ours master`, then `git checkout master && git merge --ff-only fresh-start` and push
+- [x] After the deploy: `/package.json` and `/TODO.md` on the live site show the 404 page; images, styles and the form all work
 
 ## Polish and performance
 
