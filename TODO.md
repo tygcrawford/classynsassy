@@ -6,7 +6,7 @@
 - [ ] Real FAQ answers: who supplies the alcohol, travel area and fees, how far ahead to book, deposit and cancellation terms, minimum hours, licensing and insurance, under-21 guests
 - [ ] Pricing or packages, even just "starting at $X"
 - [ ] Owner's name and story in the About section
-- [ ] 3–5 real testimonials with first name and event type
+- [x] Real testimonials with first name and event type
 
 ## Launch (deploying fresh-start to master)
 

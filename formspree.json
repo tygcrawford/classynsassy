@@ -8,7 +8,7 @@
         "email": { "type": "email", "required": true },
         "phone": { "type": "text", "required": true, "maxlength": 30 },
         "eventdate": { "type": "text", "required": true },
-        "guests": { "type": "numeric", "required": true, "min": 1 },
+        "guests": { "type": "text", "required": true, "maxlength": 20 },
         "eventtype": { "type": "text", "required": true },
         "eventlocation": { "type": "text", "required": true, "maxlength": 200 },
         "message": { "type": "text", "maxlength": 5000 }
